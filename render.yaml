@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: cloud-letter-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: VOLCANO_API_KEY
+        sync: false
+      - key: VOLCANO_API_URL
+        value: https://ark.cn-beijing.volces.com/api/v3
+      - key: VOLCANO_MODEL
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
+
